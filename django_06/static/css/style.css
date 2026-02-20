@@ -1,0 +1,62 @@
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== GLOBAL ===== */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f8;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ===== HEADER ===== */
+header {
+    background-color: #1f2937;
+    padding: 15px 40px;
+    color: #ffffff;
+}
+
+header h2 {
+    font-size: 22px;
+}
+
+/* ===== MAIN ===== */
+main {
+    padding: 40px;
+    min-height: 80vh;
+}
+
+/* ===== CONTENT CARD ===== */
+main h1 {
+    margin-bottom: 10px;
+}
+
+main p {
+    margin-bottom: 15px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background-color: #1f2937;
+    color: #ffffff;
+    text-align: center;
+    padding: 12px;
+}
+
+/* ===== BUTTONS ===== */
+.btn {
+    display: inline-block;
+    background-color: #2563eb;
+    color: #ffffff;
+    padding: 8px 16px;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.btn:hover {
+    background-color: #1d4ed8;
+}

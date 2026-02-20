@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio | Web Developer</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f6f8;
+            color: #333;
+        }
+        header {
+            background-color: #1f2937;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        section {
+            padding: 30px;
+            max-width: 900px;
+            margin: auto;
+            background-color: white;
+            margin-top: 20px;
+            border-radius: 6px;
+        }
+        h2 {
+            color: #1f2937;
+        }
+        ul {
+            line-height: 1.8;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: #1f2937;
+            color: white;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>{{ name|default:"Your Name" | upper }}</h1>
+    <p>Web Developer | Python | Django</p>
+</header>
+
+<section>
+    <h2>About Me</h2>
+    <p>
+        Hello! I am a passionate web developer specializing in Python and Django.
+        I enjoy building clean, scalable, and user-friendly web applications.
+    </p>
+</section>
+
+<section>
+    <h2>Skills</h2>
+    <ul>
+        <li>Python</li>
+        <li>Django</li>
+        <li>HTML, CSS</li>
+        <li>JavaScript (Basics)</li>
+        <li>SQLite / MySQL</li>
+        <li>Git & GitHub</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Projects</h2>
+    <ul>
+        <li>Portfolio Website using Django</li>
+        <li>CRUD Application with SQLite</li>
+        <li>User Authentication System</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Contact</h2>
+    <p>Email: {{ email|default:"your_email@example.com" }}</p>
+    <p>Phone: {{ phone|default:"+91-XXXXXXXXXX" }}</p>
+</section>
+
+<footer>
+    <p>© {{ year }} | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>

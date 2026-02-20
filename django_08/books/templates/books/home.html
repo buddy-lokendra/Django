@@ -1,0 +1,12 @@
+{% extends 'books/base.html' %}
+
+{% block title %}Home{% endblock %}
+
+{% block content %}
+<h2 class="text-center">📚 Books Dashboard</h2>
+
+<div class="d-flex justify-content-center gap-3 mt-4">
+    <a href="{% url 'book_list' %}" class="btn btn-primary">View All Books</a>
+    <a href="{% url 'add_book' %}" class="btn btn-success">Add Book</a>
+</div>
+{% endblock %}

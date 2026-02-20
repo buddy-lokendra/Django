@@ -1,0 +1,22 @@
+{% extends 'books/base.html' %}
+{% block content %}
+
+<table class="table table-bordered">
+<tr>
+    <th>ID</th><th>Name</th><th>Price</th><th>Action</th>
+</tr>
+
+{% for book in books %}
+<tr>
+    <td>{{ book.id }}</td>
+    <td>{{ book.bookname }}</td>
+    <td>{{ book.bookprice }}</td>
+    <td>
+        <a href="{% url 'update_book' book.id %}" class="btn btn-warning btn-sm">Edit</a>
+        <a href="{% url 'delete_book' book.id %}" class="btn btn-danger btn-sm">Delete</a>
+    </td>
+</tr>
+{% endfor %}
+</table>
+
+{% endblock %}

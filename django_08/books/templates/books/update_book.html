@@ -1,0 +1,32 @@
+{% extends 'books/base.html' %}
+
+{% block title %}Update Book{% endblock %}
+
+{% block content %}
+<h2 class="mb-4">Update Book</h2>
+
+<form method="post" class="card p-4 shadow">
+    {% csrf_token %}
+
+    <div class="mb-3">
+        <label class="form-label">Book Name</label>
+        <input type="text" name="name" class="form-control"
+               value="{{ book.bookname }}" required>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Price</label>
+        <input type="number" name="price" class="form-control"
+               value="{{ book.bookprice }}" required>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Subject</label>
+        <input type="text" name="subject" class="form-control"
+               value="{{ book.subject }}" required>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Update</button>
+    <a href="{% url 'book_list' %}" class="btn btn-secondary">Cancel</a>
+</form>
+{% endblock %}

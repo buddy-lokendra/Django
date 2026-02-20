@@ -1,0 +1,71 @@
+{% extends 'books/base.html' %}
+
+{% block title %}Welcome | Books Management{% endblock %}
+
+{% block content %}
+<div class="text-center mb-5">
+    <h1 class="fw-bold">Books Management System</h1>
+    <p class="text-muted">
+        A professional Django-based application to manage books efficiently.
+    </p>
+</div>
+
+<div class="row g-4">
+
+    <!-- Card 1 -->
+    <div class="col-md-4">
+        <div class="card h-100 shadow">
+            <div class="card-body text-center">
+                <h5 class="card-title">View Books</h5>
+                <p class="card-text">
+                    Browse all available books with details like price and subject.
+                </p>
+                <a href="{% url 'book_list' %}" class="btn btn-primary">
+                    Go to Books
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="col-md-4">
+        <div class="card h-100 shadow">
+            <div class="card-body text-center">
+                <h5 class="card-title">Add New Book</h5>
+                <p class="card-text">
+                    Add new books to the system with complete information.
+                </p>
+                <a href="{% url 'add_book' %}" class="btn btn-success">
+                    Add Book
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="col-md-4">
+        <div class="card h-100 shadow">
+            <div class="card-body text-center">
+                <h5 class="card-title">Admin Panel</h5>
+                <p class="card-text">
+                    Manage users, permissions, and database records securely.
+                </p>
+                <a href="{% url 'admin:index' %}" class="btn btn-warning">
+                    Open Admin
+                </a>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<hr class="my-5">
+
+<div class="text-center">
+    <h4>Why This Project?</h4>
+    <p class="text-muted">
+        Built using Django, Bootstrap, and SQLite.  
+        This project demonstrates CRUD operations, clean UI, and best practices.
+    </p>
+</div>
+{% endblock %}

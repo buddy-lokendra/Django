@@ -1,0 +1,71 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Contact Us
+{% endblock %}
+
+{% block content %}
+<div class="container my-5">
+    <div class="row shadow rounded overflow-hidden">
+
+        <!-- LEFT SIDE IMAGE -->
+        <div class="col-md-6 p-0 d-none d-md-block">
+            <img 
+                src="https://images.unsplash.com/photo-1521791136064-7986c2920216"
+                alt="Contact Image"
+                class="img-fluid h-100 w-100"
+                style="object-fit: cover;"
+            >
+        </div>
+
+        <!-- RIGHT SIDE FORM -->
+        <div class="col-md-6 p-5 bg-white">
+            <h2 class="mb-3">Contact Us</h2>
+            <p class="text-muted mb-4">
+                If you have any questions, feel free to reach out.
+            </p>
+
+            <form method="post">
+                {% csrf_token %}
+
+                <div class="mb-3">
+                    <label class="form-label">Name</label>
+                    <input 
+                        type="text" 
+                        class="form-control" 
+                        name="name" 
+                        placeholder="Enter your name"
+                        required
+                    >
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Email</label>
+                    <input 
+                        type="email" 
+                        class="form-control" 
+                        name="email" 
+                        placeholder="Enter your email"
+                        required
+                    >
+                </div>
+
+                <div class="mb-4">
+                    <label class="form-label">Message</label>
+                    <textarea 
+                        class="form-control" 
+                        name="message" 
+                        rows="4"
+                        placeholder="Write your message"
+                    ></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary w-100">
+                    Send Message
+                </button>
+            </form>
+        </div>
+
+    </div>
+</div>
+{% endblock %}
